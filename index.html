@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Algorithms of Qadar</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:wght@400;600;700&display=swap');
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px;
+            background-color: #ffffff;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Poppins', 'Hind Siliguri', sans-serif;
+            color: #1a237e; /* Deep Navy Blue */
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #555;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        .author-box {
+            background-color: #f5f5f5;
+            padding: 15px;
+            border-left: 5px solid #1a237e;
+            margin-bottom: 40px;
+        }
+
+        .author-name {
+            font-weight: 700;
+            font-size: 1.1em;
+            display: block;
+        }
+
+        .designation {
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        .section {
+            margin-bottom: 35px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .section-title {
+            font-size: 1.4em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            color: #0d47a1;
+        }
+
+        .icon {
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+
+        .concept-title {
+            font-weight: 600;
+            font-size: 1.1em;
+            color: #000;
+            margin-top: 15px;
+            display: block;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin-bottom: 10px;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        li::before {
+            content: "•";
+            color: #1a237e;
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: -1em;
+        }
+
+        .quote-box {
+            background-color: #e8eaf6;
+            padding: 20px;
+            border-radius: 8px;
+            font-style: italic;
+            text-align: center;
+            margin: 30px 0;
+            color: #283593;
+            font-weight: 500;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #1a237e;
+            font-size: 0.9em;
+        }
+
+        .social-links a {
+            color: #1a237e;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: 600;
+        }
+
+        /* Tech Highlights */
+        .tech-term {
+            background-color: #e3f2fd;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.9em;
+            color: #0277bd;
+            font-weight: 600;
+        }
+
+        @media print {
+            body { padding: 0; }
+            .section { page-break-inside: avoid; }
+            a { text-decoration: none; color: #000; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Algorithms of Qadar 🌐</h1>
+        <div class="subtitle">"আমার দোয়া কেন কবুল হচ্ছে না?" (লজিক vs ডিভাইন উইজডম)</div>
+        
+        <div class="author-box">
+            <span class="author-name">ইহতিশামুল হক নাঈম</span>
+            <span class="designation">ইসলামিক স্কলার | এআই সফটওয়্যার ইঞ্জিনিয়ার</span>
+        </div>
+    </header>
+
+    <div class="section">
+        <div class="section-title"><span class="icon">🎮</span> লেভেল ১: বিগ ডাটা vs একটা পিক্সেল</div>
+        <span class="concept-title">আমরা কেন পুরো ছবিটা দেখি না?</span>
+        <p>মনে করো, তুমি একটা বিশাল 8K রেজোলিউশনের ছবির দিকে তাকিয়ে আছো। কিন্তু সমস্যা হলো, তুমি মাত্র <strong>১টা পিক্সেল</strong> দেখতে পাচ্ছো এবং সেটা কালো রঙের। তুমি ভাবলে, "পুরো ছবিটাই নিশ্চয়ই অন্ধকার!" কিন্তু যিনি পুরো ছবিটা দেখছেন, তিনি জানেন ওই কালো পিক্সেলটা আসলে একটা সুন্দর চোখের মণি।</p>
+        
+        <ul>
+            <li><strong>Logic:</strong> আমাদের ব্রেইন শুধু বর্তমান বা 'Present' প্রসেস করতে পারে। কিন্তু আল্লাহর কাছে আছে <span class="tech-term">Infinite Dataset</span> (অতীত, বর্তমান ও ভবিষ্যৎ)।</li>
+            <li><strong>Tech Hack:</strong> ইউটিউব বা টিকটক অ্যালগরিদম যখন তোমার পছন্দের ভিডিও দেখায় না, তুমি বিরক্ত হও। কিন্তু অ্যালগরিদম ভালো জানে কোন ভিডিওটা তোমার 'ওয়াচ-টাইম' বাড়াবে। ঠিক তেমনি, আল্লাহ হলেন <strong>আল-হাকিম (সর্বজ্ঞানী)</strong>। তিনি জানেন কোন জিনিসটা তোমার <strong>'আখেরাতের ওয়াচ-টাইম'</strong> বাড়াবে।</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="icon">🛡️</span> লেভেল ২: দ্য প্রোটেকশন ফায়ারওয়াল</div>
+        <span class="concept-title">আল্লাহ কেন মাঝে মাঝে 'না' বলেন?</span>
+        <p>গেম খেলার সময় বা কোডিং করার সময় আমরা মাঝে মাঝে শর্ট-টার্ম লস মেনে নিই একটা বড় জয়ের জন্য। আল্লাহর প্ল্যানিং-ও অনেকটা সেরকম।</p>
+        
+        <ul>
+            <li><strong>বাস্তব উদাহরণ:</strong> ধরো, তুমি আল্লাহর কাছে একটা লেটেস্ট স্পোর্টস বাইক চাইলে। কিন্তু আল্লাহ জানেন, আগামী মঙ্গলবার ওই বাইকটা থাকলে তুমি হাইওয়েতে এক্সিডেন্ট করবে।</li>
+            <li><strong>আসল ঘটনা:</strong> তুমি ভাবছো আল্লাহ তোমাকে 'রিজেক্ট' করেছেন। আসলে আল্লাহর সিস্টেমে এটা হলো <span class="tech-term">Protection Firewall</span>। তিনি তোমাকে ধ্বংস হওয়া থেকে বাঁচালেন।</li>
+        </ul>
+        <p><em>"হতে পারে তোমরা এমন কিছু চাও যা তোমাদের জন্য ক্ষতিকর... আল্লাহ জানেন, তোমরা জানো না।" (সূরা বাকারা: ২১৬)</em></p>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="icon">📡</span> লেভেল ৩: ৩ ধরণের সার্ভার রেসপন্স</div>
+        <span class="concept-title">দোয়া কখনো 'Delete' হয় না, শুধু স্ট্যাটাস চেঞ্জ হয়।</span>
+        
+        <ul>
+            <li><strong>✅ Status: OK (Immediate Grant)</strong><br> তুমি যা চাইলে, আল্লাহ তখনই দিলেন। কারণ তিনি জানেন এটা তোমার জন্য পারফেক্ট।</li>
+            <li><strong>⏳ Status: Buffering / Pending (Wait)</strong><br> আল্লাহ দেখছেন তুমি দোয়ার মাধ্যমে তাঁর কাছে কাঁদছো। এই কানেকশনটা আল্লাহর কাছে এত ভালো লাগছে যে, তিনি এখনই দিয়ে দিয়ে কানেকশনটা কাটতে চান না। তিনি তোমার <span class="tech-term">Sabr</span> লেভেল আপগ্রেড করছেন।</li>
+            <li><strong>🔄 Status: Redirected (Better Gift)</strong><br> তুমি চাইলে একটা সাধারণ 'স্মার্টফোন', কিন্তু আল্লাহ দেখলেন এটা পেলে তোমার পড়াশোনা বা ঈমান নষ্ট হবে। তাই তিনি ওটা না দিয়ে বিনিময়ে তোমার শরীর থেকে একটা বড় রোগ সারিয়ে দিলেন।</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="icon">🛠️</span> লেভেল ৪: ফিক্সিং দ্য বাগ (Self-Check)</div>
+        <span class="concept-title">তোমার কানেকশনে কি কোনো সমস্যা আছে?</span>
+        <p>মাঝে মাঝে সার্ভার ঠিক থাকে, কিন্তু আমাদের ওয়াইফাই সিগন্যালে সমস্যা থাকে।</p>
+        <ul>
+            <li>🚫 <strong>হারাম ইনকাম (Virus):</strong> হারাম টাকা বা খাবার হলো কম্পিউটারের ভাইরাসের মতো। এটা দোয়া আপলোড হতে ব্লক করে দেয়।</li>
+            <li>⚠️ <strong>মনোযোগ নেই (Weak Signal):</strong> মন অন্য দিকে রেখে দোয়া করা হলো 'Weak Signal'-এর মতো। এটা সার্ভার পর্যন্ত পৌঁছায় না। ফোকাস ঠিক করো!</li>
+        </ul>
+    </div>
+
+    <div class="quote-box">
+        "দোয়া হলো মহাবিশ্বের একমাত্র কোড যা তোমার ডেসটিনি বা ভাগ্যকে রি-রাইট (Rewrite) করতে পারে। তাই উত্তর না পেলেও নক করতে থাকো। তোমার রব তোমাকে আনসাবস্ক্রাইব করেননি।"
+    </div>
+
+    <div class="footer">
+        <p><strong>Stay Connected</strong></p>
+        <div class="social-links">
+            <a href="https://www.youtube.com/@IHTISHAMUL">YouTube</a> | 
+            <a href="https://www.facebook.com/naeemazhar2">Facebook</a>
+        </div>
+    </div>
+
+</body>
+</html>
